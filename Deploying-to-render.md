@@ -1,5 +1,3 @@
-# Deploy a shadow link
-
 ## Render
 * Create a render account with smailpro or gmail
 * Click on Static Sites 
