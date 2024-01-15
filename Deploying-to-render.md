@@ -8,7 +8,9 @@
 * Paste this link https://github.com/Wyn213/shadower
 * click "Continue"
 * (you may need to set the "Publish Dir" to **./**
+
 ### add a freedns subdomain
+
 * create a freedns account (temp emails get banned fast)
 * create a subdomain with whatever domain and educational name
 * make an A record pointing to **216.24.57.1**
