@@ -5,6 +5,7 @@
 * Click on Static Sites <br><kbd><img src="https://i.ibb.co/rxNGf4D/image.png" width="250px" style="border-radius: 12px;"></img>
 </kbd>
 * scroll to the bottom and click "Public Git repository" <br><kbd><img src="https://i.ibb.co/TgjcC2H/image.png"></img></kbd><br>
+
 * Paste this link https://github.com/Wyn213/shadower
 * click "Continue"
 * (you may need to set the "Publish Dir" to **./**
