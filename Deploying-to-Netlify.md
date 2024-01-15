@@ -1,4 +1,4 @@
-### How to make a Shadow V1 link
+### How to make a Shadow Links on Netlify
 
 1. open https://netlify.com
 
